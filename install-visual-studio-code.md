@@ -7,10 +7,6 @@ If you want to use the builtin support for .env file add the following to launch
 ```
     "configurations": [
         {
-            "type": "node",
-            "request": "launch",
-            "name": "Launch Program",
-            "program": "${workspaceFolder}/local/index.js",
             "envFile": "${workspaceFolder}/.env"
         }
     ]
