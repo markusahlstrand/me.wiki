@@ -8,3 +8,8 @@ export PATH=$GOPATH/bin:$PATH
 ```
 
 Reload profile : source ~/.bash_profile
+
+To get debugging working with visual studio code install delve:
+```
+go get -u github.com/derekparker/delve/cmd/dlv
+```
