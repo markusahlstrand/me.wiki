@@ -12,6 +12,7 @@ Install general stuff (preferably in this order):
 - franz
 
 Dev related:
+- Docker for mac
 - [[install node]]
 - [[install golang]]
 - [[install visual studio code]]
