@@ -1,0 +1,3 @@
+- Restart the mac
+- Press and hold Option-Command-R until a spinning globe appears, then release the keys.
+- Select reinstall and the main partition of the hd. If there's not sufficient space, first start the disc utility to erase the main partition.
