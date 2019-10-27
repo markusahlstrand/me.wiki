@@ -5,7 +5,7 @@ In case it's used..
 
 Install general stuff (preferably in this order):
 - brew
-- run [brew script]
+- run [[brew script]]
 - lastpass extension
 
 Dev related:
