@@ -6,6 +6,7 @@ In case it's used..
 Install general stuff (preferably in this order):
 - brew
 - run [[brew script]]
+- onenote from app store
 - lastpass extension
 
 Dev related:
