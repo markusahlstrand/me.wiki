@@ -1,5 +1,5 @@
 ```
-brew install git nodejs python@2
+brew install git nodejs python@2 awscli
 brew cask install iterm2
 brew cask install firefox
 brew cask install google-chrome
