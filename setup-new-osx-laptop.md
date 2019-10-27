@@ -5,11 +5,8 @@ In case it's used..
 
 Install general stuff (preferably in this order):
 - brew
-- chrome
-- firefox
-- lastpass
-- airmail
-- franz
+- run [brew script]
+- lastpass extension
 
 Dev related:
 - Docker for mac
