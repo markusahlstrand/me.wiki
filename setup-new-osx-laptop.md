@@ -9,5 +9,6 @@ Install general stuff (preferably in this order):
 - onenote from app store
 - lastpass extension
 
-Dev related:
+Ssh:
 - Add ssh keys and update ssh config file. (https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+- Set permssions for keys: `chmod 400 ~/.ssh/id_rsa`
