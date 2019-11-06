@@ -10,7 +10,4 @@ Install general stuff (preferably in this order):
 - lastpass extension
 
 Dev related:
-- Docker for mac
-- [[install node]]
-- [[install golang]]
-- [[install visual studio code]]
+- Add ssh keys and update ssh config file. (https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
