@@ -1,4 +1,4 @@
 ```
-brew install git nodejs python@2 awscli
+brew install git nodejs python@2 awscli google-cloud-sdk
 brew cask install iterm2 firefox google-chrome visual-studio-code franz
 ```
