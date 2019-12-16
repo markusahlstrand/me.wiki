@@ -14,4 +14,5 @@ Ssh:
 - Set permssions for keys: `chmod 400 ~/.ssh/id_rsa`
 
 Dev-stuff
+- If osx was updated it could break node-gyp.. In that case run `sudo rm -rf /Library/Developer/CommandLineTools` first to remove the broken installation of CommandLineTools
 - Make node-gyp work: `xcode-select --install`
