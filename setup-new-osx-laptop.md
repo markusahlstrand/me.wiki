@@ -7,7 +7,8 @@ Install general stuff (preferably in this order):
 - brew
 - run [[brew script]]
 - onenote from app store
-- lastpass extension
+- bitwarden extension
+- run [[npm script]]
 
 Ssh:
 - Add ssh keys and update ssh config file. (https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
